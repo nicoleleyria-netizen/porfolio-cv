@@ -418,6 +418,124 @@ h2 {
   gap: 1.2rem;
 }
 
+.website-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.website-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow);
+}
+
+.website-visual {
+  position: relative;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 1.3rem;
+  isolation: isolate;
+  background-size: cover;
+  background-position: center;
+  text-decoration: none;
+}
+
+.website-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(8, 12, 20, 0.06), rgba(8, 12, 20, 0.76));
+  z-index: -1;
+}
+
+.website-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 0;
+  z-index: -1;
+}
+
+.website-visual-hotel {
+  background-image: linear-gradient(180deg, rgba(12, 18, 28, 0.1), rgba(12, 18, 28, 0.85)), url("https://hostallamaison.com/assets/hero-1-B8vdPl0k.jpg");
+}
+
+.website-visual-agrimensor {
+  background-image: linear-gradient(180deg, rgba(12, 18, 28, 0.1), rgba(12, 18, 28, 0.88)), url("https://agrimensor-ya.fluxia.com.ar/images/equipo-1.png");
+}
+
+.website-visual-budget {
+  background:
+    linear-gradient(135deg, rgba(255, 139, 98, 0.5), rgba(124, 109, 255, 0.46)),
+    linear-gradient(180deg, rgba(12, 18, 28, 0.16), rgba(12, 18, 28, 0.86));
+}
+
+.website-visual-cis {
+  background-image: linear-gradient(180deg, rgba(12, 18, 28, 0.1), rgba(12, 18, 28, 0.84)), url("https://nicoleleyria-netizen.github.io/web-cis/images/logos/logo-cis-horizontal.png");
+}
+
+.website-visual-minos {
+  background-image: linear-gradient(180deg, rgba(12, 18, 28, 0.14), rgba(12, 18, 28, 0.84)), url("https://minos.yoga.fluxia.com.ar/logos/minos-naranja.png");
+}
+
+.website-badge,
+.website-cta {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  border-radius: 999px;
+}
+
+.website-badge {
+  padding: 0.4rem 0.75rem;
+  margin-bottom: 0.55rem;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.website-cta {
+  padding: 0.52rem 0.9rem;
+  background: rgba(8, 12, 20, 0.66);
+  color: #fff;
+  font-weight: 700;
+  width: auto;
+}
+
+.website-body {
+  padding: 1.35rem 1.35rem 1.5rem;
+}
+
+.website-body h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.65rem;
+}
+
+.website-body p {
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.website-body .tags {
+  margin-bottom: 1rem;
+}
+
+.website-body a {
+  color: var(--text);
+  font-weight: 700;
+}
+
 .project-card {
   overflow: hidden;
   border-radius: 28px;
@@ -638,6 +756,7 @@ h2 {
   .hero-grid,
   .two-column,
   .contact-grid,
+  .website-grid,
   .project-grid,
   .skills-grid {
     grid-template-columns: 1fr;
